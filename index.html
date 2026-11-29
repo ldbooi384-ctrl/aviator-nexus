@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090914">
+  <title>Aviator Nexus 2.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-icon">✈</span>
+      <div>
+        <h1>AVIATOR NEXUS</h1>
+        <p>ANALYZER 2.0</p>
+      </div>
+    </div>
+    <span class="status">● SYSTEM ONLINE</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <p class="eyebrow">SMART ROUND ANALYTICS</p>
+      <h2>Welcome to <span>Nexus.</span></h2>
+      <p>Track rounds. Analyze history. Understand patterns.</p>
+    </section>
+
+    <section class="panel">
+      <h3>ROUND ENTRY</h3>
+      <p>Enter a completed round multiplier.</p>
+      <div class="entry">
+        <input id="multiplier" type="number"
+          min="1" step="0.01" placeholder="e.g. 2.50">
+        <button id="addRound">ADD ROUND</button>
+      </div>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <p>TOTAL ROUNDS</p>
+        <strong id="total">0</strong>
+      </div>
+      <div class="stat">
+        <p>AVERAGE</p>
+        <strong id="average">0.00x</strong>
+      </div>
+      <div class="stat">
+        <p>HIGHEST</p>
+        <strong id="highest">0.00x</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>ROUND HISTORY</h3>
+      <div id="history" class="history">
+        <p>No rounds entered yet.</p>
+      </div>
+      <button id="clearRounds" class="secondary">
+        CLEAR HISTORY
+      </button>
+    </section>
+
+    <section class="panel">
+      <h3>ANALYSIS</h3>
+      <p id="analysis">
+        Enter completed rounds to begin statistical analysis.
+      </p>
+      <p class="disclaimer">
+        Historical statistics do not predict future Aviator
+        outcomes. Every round remains uncertain.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    AVIATOR NEXUS 2.0 · SMART ROUND ANALYTICS
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
