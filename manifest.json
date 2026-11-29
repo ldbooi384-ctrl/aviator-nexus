@@ -1,0 +1,20 @@
+
+{
+  "name": "Aviator Nexus 2.0",
+  "short_name": "Aviator Nexus",
+  "description": "Smart Aviator round analytics",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090914",
+  "theme_color": "#090914",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
